@@ -1,0 +1,12 @@
+{
+  "robot": {
+    "host": "192.168.5.1",
+    "port": 29999,
+    "motionPort": 30003,
+    "feedbackPort": 30004
+  },
+  "server": {
+    "host": "192.168.5.1",
+    "port": 6601
+  }
+}

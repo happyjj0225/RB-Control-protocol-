@@ -1,0 +1,43 @@
+{
+  "GRIPPER": {
+    "idle_1": "ToolDO(1, 1)",
+    "idle_2": "ToolDO(2, 1)",
+    "open_1": "ToolDO(1, 0)",
+    "open_2": "ToolDO(2, 1)",
+    "close_1": "ToolDO(1, 1)",
+    "close_2": "ToolDO(2, 0)"
+  },
+  "PAUSE": {
+    "pause": "Pause()",
+    "continue": "Continue()"
+  },
+  "SCRIPT": {
+    "run": "RunScript(blockly_dobot_0406)",
+    "stop": "Stop()",
+    "get_scr_name": "GetScrName()"
+  },
+  "MOVEMENT": {
+    "home_pose": "MovJ(pose={-588.6979,155.05,356.7236,-175.6931,-1.4413,165.5511}, user=0, tool=1, a=20, v=50)",
+    "clean_pose": "MovJ(pose={-588.6979,155.05,356.7236,-175.6931,-1.4413,165.5511}, user=0, tool=1, a=20, v=50)"
+  },
+  "ERROR": {
+    "clear": "ClearError()"
+  },
+  "ROBOT_CONTROL": {
+    "enable": "EnableRobot(0.5)",
+    "disable": "DisableRobot()",
+    "request_control": "RequestControl()",
+    "tcp_on": "RequestControl()"
+  },
+  "DASHBOARD": {
+    "close": "close()"
+  },
+  "DIRECT_TEACH": {
+    "start": "StartDrag()",
+    "stop": "StopDrag()"
+  },
+  "EMERGENCY": {
+    "stop": "EmergencyStop(1)",
+    "release": "EmergencyStop(0)"
+  }
+}

@@ -1,0 +1,725 @@
+{
+  "date": "2026-01-21",
+  "records": [
+    {
+      "timestamp": "2026-01-21T06:00:00.584880",
+      "menuName": "순살+허니",
+      "cookTime": 435,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T06:01:57.584880",
+      "menuName": "순살+후라이드/양념",
+      "cookTime": 486,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T06:02:54.584880",
+      "menuName": "싱글윙+간장",
+      "cookTime": 1077,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T07:00:59.584880",
+      "menuName": "한마리+간장",
+      "cookTime": 602,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T07:01:56.584880",
+      "menuName": "순살+간장",
+      "cookTime": 473,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T07:03:53.584880",
+      "menuName": "윙박스+레드",
+      "cookTime": 1094,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T07:04:51.584880",
+      "menuName": "한마리+레드",
+      "cookTime": 588,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T07:05:48.584880",
+      "menuName": "스틱+간장",
+      "cookTime": 1029,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T08:00:58.584880",
+      "menuName": "한마리+허니갈릭",
+      "cookTime": 589,
+      "overcookTime": 8
+    },
+    {
+      "timestamp": "2026-01-21T08:02:55.584880",
+      "menuName": "스틱+레드",
+      "cookTime": 1030,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T08:04:50.584880",
+      "menuName": "윙박스+간장",
+      "cookTime": 1085,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T08:06:47.584880",
+      "menuName": "콤보+간장",
+      "cookTime": 896,
+      "overcookTime": 9
+    },
+    {
+      "timestamp": "2026-01-21T08:07:45.584880",
+      "menuName": "순살+허니갈릭",
+      "cookTime": 480,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T08:08:42.584880",
+      "menuName": "한마리+간장",
+      "cookTime": 591,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T08:10:39.584880",
+      "menuName": "순살+간장",
+      "cookTime": 492,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T09:03:52.584880",
+      "menuName": "순살+레드",
+      "cookTime": 481,
+      "overcookTime": 14
+    },
+    {
+      "timestamp": "2026-01-21T09:05:49.584880",
+      "menuName": "싱글윙+레드",
+      "cookTime": 1072,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T09:06:46.584880",
+      "menuName": "콤보+레드",
+      "cookTime": 913,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T09:07:44.584880",
+      "menuName": "한마리+후라이드/양념",
+      "cookTime": 647,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T09:09:41.584880",
+      "menuName": "한마리+허니갈릭",
+      "cookTime": 608,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T09:11:36.584880",
+      "menuName": "윙박스+레드",
+      "cookTime": 1083,
+      "overcookTime": 13
+    },
+    {
+      "timestamp": "2026-01-21T09:13:33.584880",
+      "menuName": "윙박스+간장",
+      "cookTime": 1074,
+      "overcookTime": 9
+    },
+    {
+      "timestamp": "2026-01-21T10:08:43.584880",
+      "menuName": "순살+허니",
+      "cookTime": 454,
+      "overcookTime": 13
+    },
+    {
+      "timestamp": "2026-01-21T10:09:40.584880",
+      "menuName": "순살+후라이드/양념",
+      "cookTime": 475,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T10:10:38.584880",
+      "menuName": "스틱+레드",
+      "cookTime": 1019,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T10:12:35.584880",
+      "menuName": "순살+레드",
+      "cookTime": 470,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T10:13:32.584880",
+      "menuName": "싱글윙+레드",
+      "cookTime": 1091,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T10:14:30.584880",
+      "menuName": "콤보+간장",
+      "cookTime": 885,
+      "overcookTime": 12
+    },
+    {
+      "timestamp": "2026-01-21T10:16:27.584880",
+      "menuName": "한마리+후라이드/양념",
+      "cookTime": 666,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T11:11:37.584880",
+      "menuName": "싱글윙+간장",
+      "cookTime": 1066,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T11:12:34.584880",
+      "menuName": "한마리+레드",
+      "cookTime": 607,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T11:15:29.584880",
+      "menuName": "콤보+레드",
+      "cookTime": 902,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T11:16:26.584880",
+      "menuName": "순살+허니",
+      "cookTime": 443,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T11:17:24.584880",
+      "menuName": "한마리+허니갈릭",
+      "cookTime": 597,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T11:19:21.584880",
+      "menuName": "스틱+레드",
+      "cookTime": 1008,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T11:20:18.584880",
+      "menuName": "순살+레드",
+      "cookTime": 489,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T12:14:31.584880",
+      "menuName": "스틱+간장",
+      "cookTime": 1018,
+      "overcookTime": 9
+    },
+    {
+      "timestamp": "2026-01-21T12:15:28.584880",
+      "menuName": "순살+허니갈릭",
+      "cookTime": 469,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T12:17:25.584880",
+      "menuName": "한마리+간장",
+      "cookTime": 610,
+      "overcookTime": 8
+    },
+    {
+      "timestamp": "2026-01-21T12:18:23.584880",
+      "menuName": "순살+후라이드/양념",
+      "cookTime": 494,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T12:19:20.584880",
+      "menuName": "싱글윙+간장",
+      "cookTime": 1085,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T12:22:15.584880",
+      "menuName": "싱글윙+레드",
+      "cookTime": 1080,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T12:23:12.584880",
+      "menuName": "콤보+레드",
+      "cookTime": 891,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T13:18:22.584880",
+      "menuName": "순살+간장",
+      "cookTime": 481,
+      "overcookTime": 17
+    },
+    {
+      "timestamp": "2026-01-21T13:20:19.584880",
+      "menuName": "윙박스+레드",
+      "cookTime": 1072,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T13:21:17.584880",
+      "menuName": "한마리+레드",
+      "cookTime": 596,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T13:22:14.584880",
+      "menuName": "스틱+간장",
+      "cookTime": 1007,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T13:24:11.584880",
+      "menuName": "순살+허니갈릭",
+      "cookTime": 488,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T13:25:09.584880",
+      "menuName": "순살+허니",
+      "cookTime": 462,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T13:26:06.584880",
+      "menuName": "순살+후라이드/양념",
+      "cookTime": 483,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T14:21:16.584880",
+      "menuName": "윙박스+간장",
+      "cookTime": 1093,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T14:23:13.584880",
+      "menuName": "콤보+간장",
+      "cookTime": 904,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T14:25:08.584880",
+      "menuName": "한마리+간장",
+      "cookTime": 599,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T14:27:05.584880",
+      "menuName": "순살+간장",
+      "cookTime": 470,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T14:28:03.584880",
+      "menuName": "싱글윙+간장",
+      "cookTime": 1074,
+      "overcookTime": 19
+    },
+    {
+      "timestamp": "2026-01-21T14:29:00.584880",
+      "menuName": "한마리+레드",
+      "cookTime": 585,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T14:30:57.584880",
+      "menuName": "스틱+간장",
+      "cookTime": 1026,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T15:24:10.584880",
+      "menuName": "한마리+후라이드/양념",
+      "cookTime": 655,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T15:26:07.584880",
+      "menuName": "한마리+허니갈릭",
+      "cookTime": 586,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T15:27:04.584880",
+      "menuName": "스틱+레드",
+      "cookTime": 1027,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T15:28:02.584880",
+      "menuName": "윙박스+레드",
+      "cookTime": 1091,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T15:29:59.584880",
+      "menuName": "윙박스+간장",
+      "cookTime": 1082,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T15:32:54.584880",
+      "menuName": "순살+허니갈릭",
+      "cookTime": 477,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T15:33:51.584880",
+      "menuName": "한마리+간장",
+      "cookTime": 588,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T16:29:01.584880",
+      "menuName": "순살+레드",
+      "cookTime": 478,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T16:30:58.584880",
+      "menuName": "싱글윙+레드",
+      "cookTime": 1069,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T16:31:56.584880",
+      "menuName": "콤보+간장",
+      "cookTime": 893,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T16:32:53.584880",
+      "menuName": "한마리+후라이드/양념",
+      "cookTime": 674,
+      "overcookTime": 12
+    },
+    {
+      "timestamp": "2026-01-21T16:34:50.584880",
+      "menuName": "한마리+허니갈릭",
+      "cookTime": 605,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T16:35:48.584880",
+      "menuName": "순살+간장",
+      "cookTime": 489,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T16:36:45.584880",
+      "menuName": "윙박스+레드",
+      "cookTime": 1080,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T17:31:55.584880",
+      "menuName": "콤보+레드",
+      "cookTime": 910,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T17:33:52.584880",
+      "menuName": "순살+허니",
+      "cookTime": 451,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T17:35:47.584880",
+      "menuName": "스틱+레드",
+      "cookTime": 1016,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T17:37:44.584880",
+      "menuName": "순살+레드",
+      "cookTime": 467,
+      "overcookTime": 19
+    },
+    {
+      "timestamp": "2026-01-21T17:38:42.584880",
+      "menuName": "윙박스+간장",
+      "cookTime": 1071,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T17:39:39.584880",
+      "menuName": "콤보+간장",
+      "cookTime": 912,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T17:41:36.584880",
+      "menuName": "한마리+후라이드/양념",
+      "cookTime": 663,
+      "overcookTime": 8
+    },
+    {
+      "timestamp": "2026-01-21T18:34:49.584880",
+      "menuName": "순살+후라이드/양념",
+      "cookTime": 472,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T18:36:46.584880",
+      "menuName": "싱글윙+간장",
+      "cookTime": 1093,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T18:37:43.584880",
+      "menuName": "한마리+레드",
+      "cookTime": 604,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T18:38:41.584880",
+      "menuName": "싱글윙+레드",
+      "cookTime": 1088,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T18:40:38.584880",
+      "menuName": "콤보+레드",
+      "cookTime": 899,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T18:42:33.584880",
+      "menuName": "한마리+허니갈릭",
+      "cookTime": 594,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T18:44:30.584880",
+      "menuName": "스틱+레드",
+      "cookTime": 1005,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T19:39:40.584880",
+      "menuName": "스틱+간장",
+      "cookTime": 1015,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T19:40:37.584880",
+      "menuName": "순살+허니갈릭",
+      "cookTime": 466,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T19:41:35.584880",
+      "menuName": "순살+허니",
+      "cookTime": 440,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T19:43:32.584880",
+      "menuName": "순살+후라이드/양념",
+      "cookTime": 491,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T19:44:29.584880",
+      "menuName": "싱글윙+간장",
+      "cookTime": 1082,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T19:45:27.584880",
+      "menuName": "순살+레드",
+      "cookTime": 486,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T19:47:24.584880",
+      "menuName": "싱글윙+레드",
+      "cookTime": 1077,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T20:42:34.584880",
+      "menuName": "한마리+간장",
+      "cookTime": 607,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T20:43:31.584880",
+      "menuName": "순살+간장",
+      "cookTime": 478,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T20:46:26.584880",
+      "menuName": "한마리+레드",
+      "cookTime": 593,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T20:47:23.584880",
+      "menuName": "스틱+간장",
+      "cookTime": 1034,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T20:48:21.584880",
+      "menuName": "콤보+레드",
+      "cookTime": 888,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T20:50:18.584880",
+      "menuName": "순살+허니",
+      "cookTime": 459,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T20:51:15.584880",
+      "menuName": "순살+후라이드/양념",
+      "cookTime": 480,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T21:45:28.584880",
+      "menuName": "윙박스+레드",
+      "cookTime": 1069,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T21:46:25.584880",
+      "menuName": "윙박스+간장",
+      "cookTime": 1090,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T21:48:22.584880",
+      "menuName": "콤보+간장",
+      "cookTime": 901,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T21:49:20.584880",
+      "menuName": "순살+허니갈릭",
+      "cookTime": 485,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T21:50:17.584880",
+      "menuName": "한마리+간장",
+      "cookTime": 596,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T21:53:12.584880",
+      "menuName": "싱글윙+간장",
+      "cookTime": 1071,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T21:54:09.584880",
+      "menuName": "한마리+레드",
+      "cookTime": 612,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:49:19.584880",
+      "menuName": "한마리+후라이드/양념",
+      "cookTime": 652,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:51:16.584880",
+      "menuName": "한마리+허니갈릭",
+      "cookTime": 613,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:52:13.584880",
+      "menuName": "스틱+레드",
+      "cookTime": 1024,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:52:14.584880",
+      "menuName": "순살+간장",
+      "cookTime": 467,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:53:11.584880",
+      "menuName": "윙박스+레드",
+      "cookTime": 1088,
+      "overcookTime": 5
+    },
+    {
+      "timestamp": "2026-01-21T22:54:10.584880",
+      "menuName": "순살+레드",
+      "cookTime": 475,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:55:07.584880",
+      "menuName": "싱글윙+레드",
+      "cookTime": 1066,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:55:08.584880",
+      "menuName": "윙박스+간장",
+      "cookTime": 1079,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:56:05.584880",
+      "menuName": "콤보+간장",
+      "cookTime": 890,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:56:06.584880",
+      "menuName": "스틱+간장",
+      "cookTime": 1023,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:57:03.584880",
+      "menuName": "순살+허니갈릭",
+      "cookTime": 474,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:57:04.584880",
+      "menuName": "콤보+레드",
+      "cookTime": 907,
+      "overcookTime": 7
+    },
+    {
+      "timestamp": "2026-01-21T22:58:01.584880",
+      "menuName": "순살+허니",
+      "cookTime": 448,
+      "overcookTime": 0
+    },
+    {
+      "timestamp": "2026-01-21T22:58:02.584880",
+      "menuName": "한마리+후라이드/양념",
+      "cookTime": 671,
+      "overcookTime": 0
+    }
+  ]
+}

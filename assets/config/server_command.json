@@ -1,0 +1,9 @@
+{
+  "SCRIPT": {
+    "get_status": "GET_SCRIPT_STATUS",
+    "stop": "Stop()"
+  },
+  "RESPONSE": {
+    "script_on": "SCRIPT_ON"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "globalSettings": {
+    "shakeTimePercent": 35,
+    "overcookTimePercent": 3
+  },
+  "_comment_commandPriority": "명령어 우선순위 설정 (숫자가 작을수록 높은 우선순위)",
+  "commandPriority": {
+    "recipe": {
+      "_comment": "조리준수 모드: OUTPUT(0) > INPUT(1) > MOVE(2) > SHAPING/SHAPING2(3) > SHAKE/CLEAN(4)",
+      "OUTPUT": 0,
+      "INPUT": 1,
+      "MOVE": 2,
+      "SHAPING": 3,
+      "SHAPING2": 3,
+      "SHAKE": 4,
+      "CLEAN": 4
+    },
+    "production": {
+      "_comment": "AI 모드: E_OUTPUT/E_SHAPING_OUTPUT(0) > INPUT(1) > MOVE(2) > OUTPUT/SHAPING_OUTPUT(3) > SHAPING/SHAPING2(4) > SHAKE/CLEAN(5)",
+      "E_OUTPUT": 0,
+      "E_SHAPING_OUTPUT": 0,
+      "INPUT": 1,
+      "MOVE": 2,
+      "OUTPUT": 3,
+      "SHAPING_OUTPUT": 3,
+      "SHAPING": 4,
+      "SHAPING2": 4,
+      "SHAKE": 5,
+      "CLEAN": 5
+    }
+  },
+  "_comment_aiScheduler": "AI 스마트 스케줄러 (AI 모드 전용): 로봇 유휴 시간에 성형/흔들기를 미리 처리",
+  "aiScheduler": {
+    "enabled": true,
+    "lookaheadSeconds": 30,
+    "shapingLookaheadSeconds": 120,
+    "conflictWindowSeconds": 30,
+    "_comment_aiModeBasketThreshold": "AI 모드에서 생산량 기능 활성화에 필요한 최소 바스켓 수",
+    "aiModeBasketThreshold": 4
+  },
+  "_comment_menuConfig_format": "menuConfig 값 형식: \"초벌시간(preFryTime),총조리시간(cookTime),성형시작시간(shapeStartTime)\" (단위: 초). 예: \"120,600,120\"",
+  "_comment_sideConfig_format": "sideConfig 값 형식도 동일: \"초벌시간,총조리시간,성형시간\" (단위: 초)",
+  "menuConfig": {},
+  "sideConfig": {
+    "치즈볼": "0,330,0",
+    "웨지감자": "0,240,0",
+    "칩카사바": "0,30,0",
+    "막대감자": "0,270,0",
+    "꽈배기": "0,270,0",
+    "치룽지 허니": "0,330,0",
+    "치룽지 레드": "0,330,0",
+    "살살후라이드 미니 정육": "0,360,0",
+    "살살후라이드 미니 가슴": "0,300,0",
+    "교촌X노티드 츄러스": "0,150,0"
+  }
+}
